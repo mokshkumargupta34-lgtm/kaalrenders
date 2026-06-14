@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      // Safeguard against polyfills or scripts trying to overwrite window.fetch in restricted iframe/sandboxed environments.
+      (function() {
+        try {
+          var currentFetch = window.fetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() {
+              return currentFetch;
+            },
+            set: function(val) {
+              currentFetch = val;
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          console.warn("Failed to patch window.fetch:", e);
+        }
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <meta name="author" content="Moksh Kumar Gupta" />
+    <meta
+      name="description"
+      content="KAAL RENDERS — Moksh Kumar Gupta, AI cinematographer & concept director specializing in photorealistic video synthesis and high-end kinetic sequence renders."
+    />
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="KAAL RENDERS — Moksh Kumar Gupta · AI Cinematographer" />
+    <meta
+      property="og:description"
+      content="A cinematic scrollytelling portfolio of AI-generated films, mythological epics, and high-end commercial concept work."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="KAAL RENDERS — Moksh Kumar Gupta · AI Cinematographer" />
+    <meta
+      name="twitter:description"
+      content="A cinematic scrollytelling portfolio of AI-generated films, mythological epics, and high-end commercial concept work."
+    />
+
+    <!-- Inline SVG favicon: gold diamond on near-black, matching brand mark -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A0A0A'/%3E%3Crect x='11' y='11' width='10' height='10' rx='1' transform='rotate(45 16 16)' fill='%23C5A880'/%3E%3C/svg%3E"
+    />
+
+    <title>KAAL RENDERS — Moksh Kumar Gupta · AI Cinematographer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
