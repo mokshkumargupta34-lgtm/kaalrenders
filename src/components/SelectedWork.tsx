@@ -14,6 +14,7 @@ import thumbnailRamayan from "../assets/images/thumbnail_ramayan_1781425546227.j
 import thumbnailMahabharat from "../assets/images/thumbnail_mahabharat_1781425565388.jpg";
 import thumbnailNike from "../assets/images/thumbnail_nike_1781425581793.jpg";
 import thumbnailMagsafe from "../assets/images/thumbnail_magsafe_1781425598377.jpg";
+import thumbnailPuma from "../assets/images/thumbnail_puma_zNT1AX4Z4g.jpg";
 
 export default function SelectedWork() {
   const [activeProject, setActiveProject] = useState<Project | null>(null);
@@ -64,6 +65,17 @@ export default function SelectedWork() {
       color: "rgba(197, 168, 128, 0.15)",
       youtubeId: "dr6mb9LgKS4",
       description: "A minimalist, photo-realistic commercial showcase highlighting structural glass refractions, magnetic docking fields, and luxury material finishes generated completely via neural assets."
+    },
+    {
+      id: "pro_puma",
+      title: "PUMA SHOES AD",
+      category: "High-Octane AI Commercial",
+      role: "AI Creative Technologist",
+      year: "2026",
+      imageUrl: thumbnailPuma,
+      color: "rgba(34, 34, 34, 0.3)",
+      youtubeId: "zNT1A-X4Z4g",
+      description: "A kinetic AI-generated spot for Puma footwear. Combining neural motion synthesis, dramatic macro product passes, and stylized environmental lighting for a bold, energetic brand statement."
     },
   ];
 
